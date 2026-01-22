@@ -90,6 +90,10 @@ The system leverages Salesforce Apex, Triggers, and Experience Cloud to automate
 * **Data:** Salesforce Contact Object (custom Survey Link field)
 
 ---
+• User creates a contact and enters a long URL into the “Survey Link” field on the Contact record.
+
+<img width="1081" height="538" alt="image" src="https://github.com/user-attachments/assets/2c568800-7d4a-4650-ab86-065ee26a9095" />
+
 • A before-insert/update Apex Trigger invokes the ContactSurveyLinkHandler class.
 
 <img width="890" height="284" alt="image" src="https://github.com/user-attachments/assets/4e210af3-94e1-4ff4-8072-b3d2b22cc1ed" />
