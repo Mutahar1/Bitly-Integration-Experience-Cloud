@@ -1,5 +1,17 @@
 # Bitly-Integration-Experience-Cloud (Experience Cloud Demo)
 
+### 🛠️ Technology Stack
+
+[![Salesforce](https://img.shields.io/badge/Salesforce-Experience_Cloud-00A1E0?logo=salesforce)](https://www.salesforce.com/products/experience-cloud/overview/)
+[![Apex](https://img.shields.io/badge/Apex-v232.0-FF2D20?logo=salesforce)](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/)
+[![Queueable Apex](https://img.shields.io/badge/Queueable_Apex-✔-4CAF50)](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_interface_queueable.htm)
+[![Triggers](https://img.shields.io/badge/Triggers-v1.0-9C27B0)](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers.htm)
+[![Named Credentials](https://img.shields.io/badge/Named_Credentials-v1.0-2196F3)](https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/named_credentials.htm)
+[![Bitly API](https://img.shields.io/badge/Bitly_API-v4-FF9800?logo=bitly)](https://dev.bitly.com/)
+[![JSON](https://img.shields.io/badge/JSON-✔-F44336)](https://www.json.org/json-en.html)
+[![Error Logging](https://img.shields.io/badge/Error_Logging-✔-607D8B)](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_debug_log.htm)
+
+
 ## Project Overview
 
 This project is a **Salesforce Experience Cloud integration** that automatically shortens long survey URLs stored on Contact records using the **Bitly API**. Long URLs are often difficult to share, read, or embed. This project ensures that every survey link is instantly replaced with a clean, short Bitly link, providing a seamless user experience for Salesforce users and public Experience Cloud visitors.
